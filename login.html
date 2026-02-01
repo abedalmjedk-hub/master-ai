@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تسجيل الدخول | Master AI</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <canvas id="bg-canvas"></canvas>
+
+    <div class="auth-container">
+        <div class="auth-card">
+            <div class="logo" style="justify-content: center; margin-bottom: 20px;">
+                <ion-icon name="planet-outline" class="logo-icon"></ion-icon>
+                Master <span>AI</span>
+            </div>
+
+            <div class="auth-header">
+                <h2>مرحباً بعودتك</h2>
+                <p>سجل الدخول للمتابعة إلى المنصة</p>
+            </div>
+
+            <form action="app.html">
+                <div class="form-group">
+                    <label>البريد الإلكتروني</label>
+                    <input type="email" class="form-input" placeholder="name@example.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label>كلمة المرور</label>
+                    <input type="password" class="form-input" placeholder="••••••••" required>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block">تسجيل الدخول</button>
+            </form>
+
+            <div style="margin: 20px 0; position: relative;">
+                <span
+                    style="background: var(--card-bg); padding: 0 10px; color: #555; position: relative; z-index: 1;">أو</span>
+                <div
+                    style="position: absolute; width: 100%; height: 1px; background: #333; top: 50%; left: 0; z-index: 0;">
+                </div>
+            </div>
+
+            <a href="app.html" class="google-btn">
+                <ion-icon name="logo-google"></ion-icon>
+                المتابعة باستخدام Google
+            </a>
+
+            <div class="auth-footer">
+                ليس لديك حساب؟ <a href="#">إنشاء حساب جديد</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

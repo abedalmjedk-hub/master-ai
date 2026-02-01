@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master AI | المنصة الرسمية للذكاء الاصطناعي</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&family=Outfit:wght@300;500;700&display=swap"
+        rel="stylesheet">
+    <!-- Ionicons -->
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body>
+
+    <!-- Canvas Background -->
+    <canvas id="bg-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <a href="index.html" class="logo">
+            <ion-icon name="planet-outline" class="logo-icon"></ion-icon>
+            Master <span>AI</span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">الرئيسية</a></li>
+            <li><a href="#features">الخدمات</a></li>
+            <li><a href="#about">عن المنصة</a></li>
+        </ul>
+        <a href="login.html" class="cta-small">تسجيل الدخول</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="badge">الإصدار الرسمي v1.0</div>
+            <h1 class="glitch">Master AI</h1>
+            <p class="hero-subtitle">المنصة العربية المتكاملة للذكاء الاصطناعي. محادثة، توليد صور، ومساعدة برمجية في
+                مكان واحد.</p>
+            <div class="hero-buttons">
+                <a href="login.html" class="btn btn-primary">
+                    <span>ابدأ مجاناً</span>
+                    <ion-icon name="arrow-back-outline"></ion-icon>
+                </a>
+                <a href="#features" class="btn btn-secondary">
+                    <span>اكتشف المميزات</span>
+                </a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="ai-orb">
+                <div class="ring"></div>
+                <div class="ring"></div>
+                <div class="ring"></div>
+                <div class="core"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="section-padding">
+        <div class="section-header">
+            <h2>قدرات <span class="text-gradient">لا محدودة</span></h2>
+            <p>أدوات احترافية صممت لزيادة إنتاجيتك.</p>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="icon-box"><ion-icon name="chatbubbles-outline"></ion-icon></div>
+                <h3>المساعد الذكي</h3>
+                <p>محادثة طبيعية ودقيقة مع أحدث نماذج اللغة.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-box"><ion-icon name="images-outline"></ion-icon></div>
+                <h3>استوديو الصور</h3>
+                <p>توليد صور بجودة 4K من خلال الوصف النصي فقط.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="icon-box"><ion-icon name="code-slash-outline"></ion-icon></div>
+                <h3>المطور المساعد</h3>
+                <p>تصحيح الأكواد وبناء البرمجيات المعقدة بسرعة.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="section-padding" style="border-top: 1px solid var(--glass-border); padding-top: 50px;">
+            <div class="footer-content" style="display:flex; justify-content:space-between; color: #777;">
+                <p>&copy; 2026 Master AI. جميع الحقوق محفوظة.</p>
+                <div class="social-links">
+                    <a href="#"><ion-icon name="logo-twitter"></ion-icon></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

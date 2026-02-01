@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Master AI | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+</head>
+
+<body style="overflow: hidden;">
+
+    <div class="app-container">
+        <!-- Sidebar -->
+        <aside class="app-sidebar">
+            <div class="sidebar-header">
+                <button class="new-chat-btn" onclick="location.reload()">
+                    <ion-icon name="add-circle-outline"></ion-icon>
+                    محادثة جديدة
+                </button>
+            </div>
+
+            <div class="history-list">
+                <div style="color: #666; font-size: 0.8rem; margin-bottom: 10px;">اليوم</div>
+                <div class="history-item">خطة تسويق لمنتج جديد</div>
+                <div class="history-item">شرح كود Python</div>
+                <div class="history-item">تصميم شعار شركة</div>
+
+                <div style="color: #666; font-size: 0.8rem; margin: 20px 0 10px;">الأمس</div>
+                <div class="history-item">أفكار لفيديو يوتيوب</div>
+                <div class="history-item">ترجمة نص إلى الإسبانية</div>
+            </div>
+
+            <div class="user-profile">
+                <div class="avatar">M</div>
+                <div style="flex: 1;">
+                    <div style="font-weight: bold; font-size: 0.9rem;">Master User</div>
+                    <div style="font-size: 0.7rem; color: #888;">Pro Plan</div>
+                </div>
+                <ion-icon name="settings-outline" style="cursor: pointer; color: #888;"></ion-icon>
+                <a href="index.html" title="تسجيل الخروج"><ion-icon name="log-out-outline"
+                        style="cursor: pointer; color: #888;"></ion-icon></a>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="app-main">
+            <!-- Header -->
+            <header class="app-header">
+                <div class="mobile-menu-btn" style="display: none; cursor: pointer; font-size: 1.5rem; color: #fff;">
+                    <ion-icon name="menu-outline"></ion-icon>
+                </div>
+
+                <div class="model-select">
+                    Master-GPT-4 <ion-icon name="chevron-down-outline" style="font-size: 0.8rem;"></ion-icon>
+                </div>
+
+                <div style="display: flex; gap: 15px;">
+                    <ion-icon name="share-social-outline"
+                        style="cursor: pointer; color: #ccc; font-size: 1.2rem;"></ion-icon>
+                </div>
+            </header>
+
+            <!-- Chat Area -->
+            <div class="chat-container" id="chat-container">
+                <!-- Welcome Message -->
+                <div class="chat-message ai">
+                    <div class="message-avatar"><ion-icon name="planet"></ion-icon></div>
+                    <div class="message-content">
+                        <h3>مرحباً بك في Master AI 👋</h3>
+                        <p>أنا هنا لمساعدتك في أي شيء. يمكنك أن تسألني عن:</p>
+                        <div style="display: flex; gap: 10px; margin-top: 15px; flex-wrap: wrap;">
+                            <span
+                                style="background: rgba(255,255,255,0.05); padding: 8px 15px; border-radius: 20px; font-size: 0.9rem; border: 1px solid var(--glass-border); cursor: pointer;">✍️
+                                كتابة محتوى</span>
+                            <span
+                                style="background: rgba(255,255,255,0.05); padding: 8px 15px; border-radius: 20px; font-size: 0.9rem; border: 1px solid var(--glass-border); cursor: pointer;">🎨
+                                توليد صور</span>
+                            <span
+                                style="background: rgba(255,255,255,0.05); padding: 8px 15px; border-radius: 20px; font-size: 0.9rem; border: 1px solid var(--glass-border); cursor: pointer;">💻
+                                تصحيح كود</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Input Area -->
+            <div class="input-area-wrapper">
+                <div class="input-box">
+                    <textarea id="app-input" placeholder="اكتب رسالتك لـ Master AI..."></textarea>
+                    <ion-icon name="send" class="send-icon" id="app-send-btn"></ion-icon>
+                </div>
+                <div style="text-align: center; font-size: 0.7rem; color: #555; margin-top: 10px;">
+                    Master AI يمكن أن يرتكب أخطاء. يرجى التحقق من المعلومات المهمة.
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
